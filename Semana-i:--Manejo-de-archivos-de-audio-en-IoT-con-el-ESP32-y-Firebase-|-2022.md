@@ -406,3 +406,6 @@ client.loop_forever()
 En el siguiente link se puede ver el video del funcionamiento de ambos códigos: [Actividad 1 - Video](https://youtu.be/v_g0m4Bu2Co)
 
 https://user-images.githubusercontent.com/75114333/197657074-bcfa5ef3-c023-42b4-9013-dd93006df749.mp4
+
+***
+# Actividad 2
