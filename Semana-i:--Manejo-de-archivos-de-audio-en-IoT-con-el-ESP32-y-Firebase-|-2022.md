@@ -424,7 +424,7 @@ Para empezar con el primer programa de python se tiene que instalar la siguiente
 ```python
 pip install pyrebase4
 ```
-## Ejemplos
+### Ejemplos
 Una vez instalado en **ejer1.py** nos permite **agregar un usuario**:
 
 ```python
@@ -533,7 +533,7 @@ for users in all_users.each():
 ***
 
 
-## Enviar datos
+### Enviar datos
 Para poder enviar datos de la **Actividad 1** se agregan las siguientes líneas de código:
 ```python
 import pyrebase
