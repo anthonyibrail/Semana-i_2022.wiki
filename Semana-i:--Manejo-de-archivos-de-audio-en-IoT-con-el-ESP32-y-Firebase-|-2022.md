@@ -13,7 +13,7 @@ pip install psutil
 ```
 
 ***
-### Primer código
+## Primer código
 1. Empezamos con el código para enviar datos, para esto importamos las siguientes librerías
 ```python
 import paho.mqtt.client as paho
